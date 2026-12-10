@@ -1,6 +1,7 @@
 # HANDOFF — read this first on every run                updated 2026-12-10 18:40 UTC
 
-Pipeline step: C (sprint loop), Sprint 1 starting; Sprint 0 close-out waits on Vikas.
+Pipeline step: C (sprint loop). RUN NORMALLY since 2026-12-10 19:21 UTC (D12): no hourly runs, real-AI manual only.
+Sprint 0 close-out waits on Vikas.
 
 ## State
 - `sprint0/integration` 78ba1ae: Sprint 0 done, real-AI J0 3/3 PASS on his PC (CONFIRMED, 2026-11-23).

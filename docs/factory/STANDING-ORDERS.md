@@ -1,3 +1,6 @@
+> **PAUSED 2026-12-10 19:21 UTC (D12).** Vikas: "stop the 24/7 pipeline, run normally". The hourly run is disabled and
+> real-AI runs are manual only. These orders are kept for if he switches 24/7 back on.
+
 # Standing orders — Orchestra factory (24/7)          D11 · 2026-12-10 18:20 UTC
 
 Vikas, 2026-12-10 18:20 UTC: "run the 24/7 fully automatic pipeline". This reverses his 2026-11-23 rule

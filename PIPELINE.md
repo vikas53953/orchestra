@@ -43,6 +43,7 @@ Rules per sprint: small PRs with tests and before/after evidence; one model buil
 | D8 | direction | Gate B: Sprint 0-1 scope + architecture | Approved ("all good") | Vikas, chat 2026-11-22 13:35 |
 | D9 | direction | Real-AI tests: where? | On his PC only (no API key in CI). CI runs recorded replies, labelled pre-check; real-AI pass^k runs on his PC via a remote session at each PR gate / sprint gate (run mode superseded by D11: self-hosted runner, push + nightly) | Vikas, chat 2026-11-22 13:35 |
 | D11 | direction | Run mode | 24/7 fully automatic factory under docs/factory/STANDING-ORDERS.md (reverses 2026-11-23 "run normally") | Vikas, chat 2026-12-10 18:20 UTC |
+| D12 | direction | Run mode | Run normally: 24/7 factory paused, real-AI manual only, PC runner not auto-started (reverses D11) | Vikas, chat 2026-12-10 19:21 UTC |
 
 ## Open questions
 (none)
