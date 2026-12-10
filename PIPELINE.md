@@ -41,7 +41,7 @@ Rules per sprint: small PRs with tests and before/after evidence; one model buil
 
 | D10 | mechanical | SQLite driver | node:sqlite (built in) instead of better-sqlite3, to avoid native builds on Windows | rule: mechanical, logged |
 | D8 | direction | Gate B: Sprint 0-1 scope + architecture | Approved ("all good") | Vikas, chat 2026-11-22 13:35 |
-| D9 | direction | Real-AI tests: where? | On his PC only (no API key in CI). CI runs recorded replies, labelled pre-check; real-AI pass^k runs on his PC via a remote session at each PR gate / sprint gate | Vikas, chat 2026-11-22 13:35 |
+| D9 | direction | Real-AI tests: where? | On his PC only (no API key in CI). CI runs recorded replies, labelled pre-check; real-AI pass^k runs on his PC via a remote session at each PR gate / sprint gate (run mode superseded by D11: self-hosted runner, push + nightly) | Vikas, chat 2026-11-22 13:35 |
 | D11 | direction | Run mode | 24/7 fully automatic factory under docs/factory/STANDING-ORDERS.md (reverses 2026-11-23 "run normally") | Vikas, chat 2026-12-10 18:20 UTC |
 
 ## Open questions

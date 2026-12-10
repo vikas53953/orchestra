@@ -5,7 +5,7 @@ name: real-ai
 # the nightly schedule and a manual run can reach the self-hosted runner.
 on:
   push:
-    branches: [main, 'sprint*/integration']
+    branches: [main, 'sprint[0-9]*/integration']
   schedule:
     - cron: '30 20 * * *' # 02:00 IST nightly
   workflow_dispatch:
