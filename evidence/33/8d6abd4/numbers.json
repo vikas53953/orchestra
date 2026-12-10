@@ -1,0 +1,41 @@
+{
+  "base": "c31e4a74b80bbb4d2489faef072a6d809d689c4f",
+  "head": "8d6abd4037df85d3ff66bacac52a904cbdbf1565",
+  "bundleGzipKB": {
+    "base": 57,
+    "head": 57
+  },
+  "unitMs": {
+    "base": 26735,
+    "head": 26646
+  },
+  "coldStartMs": {
+    "runs": {
+      "base": [
+        787,
+        328,
+        370
+      ],
+      "head": [
+        372,
+        350,
+        378
+      ]
+    },
+    "base": 370,
+    "screens": {
+      "base": [
+        "Home"
+      ],
+      "head": [
+        "Home"
+      ]
+    },
+    "head": 372
+  },
+  "unitOk": {
+    "base": true,
+    "head": true
+  },
+  "notes": []
+}
