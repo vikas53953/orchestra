@@ -50,23 +50,3 @@ jobs:
           path: real-ai-junit.xml
           retention-days: 3
           if-no-files-found: ignore
-
-  alert:
-    name: open or update the real-ai issue on failure
-    needs: journeys
-    if: failure() && github.event_name != 'workflow_dispatch'
-    runs-on: ubuntu-latest
-    permissions:
-      issues: write
-    steps:
-      - env:
-          GH_TOKEN: ${{ github.token }}
-          RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
-          REPO: ${{ github.repository }}
-          SHA: ${{ github.sha }}
-          REF: ${{ github.ref_name }}
-        run: |
-          n=$(gh api "repos/$REPO/issues?state=open&labels=real-ai" --jq '.[0].number // empty')
-          body="Real-AI journeys failed on $SHA ($REF). Run: $RUN"
-          if [ -n "$n" ]; then gh api "repos/$REPO/issues/$n/comments" -f body="$body"
-          else gh api "repos/$REPO/issues" -f title="Real-AI journeys failing" -f body="$body" -f 'labels[]=real-ai' -f 'assignees[]=vikas53953'; fi
