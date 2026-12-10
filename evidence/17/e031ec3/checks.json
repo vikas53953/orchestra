@@ -1,0 +1,90 @@
+{
+  "pr": 17,
+  "headSha": "e031ec3f801a285d100b3d53a57504712793c623",
+  "baseSha": "78ba1ae905f9729215a59fc68b7b78225d605a4b",
+  "runUrl": "https://github.com/vikas53953/orchestra/actions/runs/48615517707",
+  "outcomes": {
+    "e2e": "skipped",
+    "installer": "skipped",
+    "typecheck": "success",
+    "tokens": "success",
+    "unit": "success",
+    "red-proof": "not-run",
+    "mutation": "cancelled",
+    "build": "skipped",
+    "evidence": "success"
+  },
+  "rows": [
+    {
+      "name": "typecheck",
+      "outcome": "success",
+      "result": "pass",
+      "label": "CONFIRMED",
+      "note": ""
+    },
+    {
+      "name": "tokens",
+      "outcome": "success",
+      "result": "pass",
+      "label": "CONFIRMED",
+      "note": ""
+    },
+    {
+      "name": "unit",
+      "outcome": "success",
+      "result": "pass",
+      "label": "CONFIRMED",
+      "note": ""
+    },
+    {
+      "name": "red-proof",
+      "outcome": "not-run",
+      "result": "not run",
+      "label": "UNVERIFIED",
+      "note": "not applicable: this PR does not change both unit tests and app source"
+    },
+    {
+      "name": "mutation",
+      "outcome": "cancelled",
+      "result": "cancelled",
+      "label": "UNVERIFIED",
+      "note": ""
+    },
+    {
+      "name": "build",
+      "outcome": "skipped",
+      "result": "skipped",
+      "label": "UNVERIFIED",
+      "note": ""
+    },
+    {
+      "name": "e2e",
+      "outcome": "skipped",
+      "result": "skipped",
+      "label": "UNVERIFIED",
+      "note": "recorded replies only (pre-check)"
+    },
+    {
+      "name": "installer",
+      "outcome": "skipped",
+      "result": "skipped",
+      "label": "UNVERIFIED",
+      "note": ""
+    },
+    {
+      "name": "evidence",
+      "outcome": "success",
+      "result": "pass",
+      "label": "CONFIRMED",
+      "note": ""
+    },
+    {
+      "name": "real-ai",
+      "outcome": "",
+      "result": "not run",
+      "label": "UNVERIFIED",
+      "note": "UNVERIFIED until run on owner's PC (D9)"
+    }
+  ],
+  "digests": {}
+}
