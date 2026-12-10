@@ -1,9 +1,13 @@
 name: real-ai
-# Real-AI journeys on Vikas's PC (D9). Manual only (see below).
-# SECURITY: the repo is public, so this NEVER runs on pull_request; only a manual run by the owner can start it.
-# Vikas, 2026-11-23 03:30 UTC: "dont run 24/7, run normally". No automatic triggers: real-AI journeys run on
-# his PC in a session when needed. This workflow stays as a manual option only.
+# Real-AI journeys on Vikas's PC (D9), fully automatic 24/7 (Vikas, 2026-12-10 18:20 UTC: "run the 24/7 fully automatic
+# pipeline", reversing his 2026-11-23 "dont run 24/7"). See docs/factory/STANDING-ORDERS.md.
+# SECURITY: the repo is public, so this NEVER runs on pull_request. Only pushes to our own branches,
+# the nightly schedule and a manual run can reach the self-hosted runner.
 on:
+  push:
+    branches: [main, 'sprint[0-9]*/integration']
+  schedule:
+    - cron: '30 20 * * *' # 02:00 IST nightly
   workflow_dispatch:
 permissions:
   contents: read
