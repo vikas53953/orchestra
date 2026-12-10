@@ -1,0 +1,90 @@
+{
+  "pr": 33,
+  "headSha": "ffbc570cbedeba05d9aaebbe718eeefb15b1ff96",
+  "baseSha": "c31e4a74b80bbb4d2489faef072a6d809d689c4f",
+  "runUrl": "https://github.com/vikas53953/orchestra/actions/runs/48627222504",
+  "outcomes": {
+    "typecheck": "success",
+    "tokens": "success",
+    "unit": "cancelled",
+    "red-proof": "skipped",
+    "mutation": "skipped",
+    "build": "skipped",
+    "e2e": "skipped",
+    "installer": "skipped",
+    "evidence": "cancelled"
+  },
+  "rows": [
+    {
+      "name": "typecheck",
+      "outcome": "success",
+      "result": "pass",
+      "label": "CONFIRMED",
+      "note": ""
+    },
+    {
+      "name": "tokens",
+      "outcome": "success",
+      "result": "pass",
+      "label": "CONFIRMED",
+      "note": ""
+    },
+    {
+      "name": "unit",
+      "outcome": "cancelled",
+      "result": "cancelled",
+      "label": "UNVERIFIED",
+      "note": ""
+    },
+    {
+      "name": "red-proof",
+      "outcome": "skipped",
+      "result": "skipped",
+      "label": "UNVERIFIED",
+      "note": ""
+    },
+    {
+      "name": "mutation",
+      "outcome": "skipped",
+      "result": "skipped",
+      "label": "UNVERIFIED",
+      "note": ""
+    },
+    {
+      "name": "build",
+      "outcome": "skipped",
+      "result": "skipped",
+      "label": "UNVERIFIED",
+      "note": ""
+    },
+    {
+      "name": "e2e",
+      "outcome": "skipped",
+      "result": "skipped",
+      "label": "UNVERIFIED",
+      "note": "recorded replies only (pre-check)"
+    },
+    {
+      "name": "installer",
+      "outcome": "skipped",
+      "result": "skipped",
+      "label": "UNVERIFIED",
+      "note": ""
+    },
+    {
+      "name": "evidence",
+      "outcome": "cancelled",
+      "result": "cancelled",
+      "label": "UNVERIFIED",
+      "note": ""
+    },
+    {
+      "name": "real-ai",
+      "outcome": "",
+      "result": "not run",
+      "label": "UNVERIFIED",
+      "note": "UNVERIFIED until run on owner's PC (D9)"
+    }
+  ],
+  "digests": {}
+}
