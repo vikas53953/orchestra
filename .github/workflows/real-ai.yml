@@ -33,6 +33,8 @@ jobs:
           $out = claude -p --output-format json --max-turns 1 --setting-sources project --strict-mcp-config -- "Reply with OK" 2>&1 | Out-String
           if ($LASTEXITCODE -ne 0 -or $out -match '"is_error":\s*true') { Write-Output "::error::preflight failed: Claude Code refused or is not signed in"; Write-Output $out; exit 1 }
       - run: npm ci
+      - name: download the Electron binary (Electron 45 no longer downloads it during npm ci)
+        run: node node_modules/electron/install.js
       - name: Electron binary present (a slow download can leave it missing and freeze the tests)
         shell: pwsh
         run: |
